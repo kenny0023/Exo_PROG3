@@ -50,3 +50,4 @@ public class Ingredient {
         return String.format("%s %s (%.0f Ar)", name, qty, price);
     }
 }
+

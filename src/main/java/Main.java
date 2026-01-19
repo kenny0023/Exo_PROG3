@@ -5,7 +5,6 @@ public class Main {
         DishDataRetriever retriever = new DishDataRetriever();
 
         try {
-            // Exemple : récupérer et afficher le plat n°1
             System.out.println("=== Affichage du plat n°1 ===");
             Dish plat1 = retriever.findDishById(1);
             if (plat1 != null) {
@@ -21,7 +20,7 @@ public class Main {
             } else {
                 System.out.println("Plat n°2 non trouvé");
             }
-            
+
         } catch (SQLException e) {
             System.err.println("Erreur SQL : " + e.getMessage());
             e.printStackTrace();
@@ -31,3 +30,4 @@ public class Main {
         }
     }
 }
+

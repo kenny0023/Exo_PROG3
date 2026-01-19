@@ -43,7 +43,7 @@ public class DishDataRetriever {
                                 rs.getInt("d_id"),
                                 rs.getString("d_name"),
                                 DishTypeEnum.valueOf(rs.getString("d_type")),
-                                rs.getDouble("d_selling_price")   // ← plus sûr pour les colonnes NUMERIC
+                                rs.getDouble("d_selling_price")
                         );
                     }
 
